@@ -1,0 +1,16 @@
+title: "מאורגן על ידי AI"
+description: "בלוג עברי על הנדסת תוכנה עם צוות AI"
+url: "https://tamirdresher.github.io"
+baseurl: "/blog-hebrew"
+lang: he
+direction: rtl
+
+markdown: kramdown
+theme: null
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
